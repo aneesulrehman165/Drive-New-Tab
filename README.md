@@ -6,6 +6,11 @@ This small Chrome extension fixes that. Double-click any file or folder in Googl
 
 It works in Chrome, Edge, Brave, and other Chromium browsers. It only runs on drive.google.com, asks for no special permissions, and does not collect any data.
 
+ !!!! Important !!!!
+ 
+ Do not delete or move the extracted folder after installing. 
+The extension stops working if the folder is removed, since Chrome loads 
+it directly from that location.
 
 REGARDS,
 Anees Ul Rehman
